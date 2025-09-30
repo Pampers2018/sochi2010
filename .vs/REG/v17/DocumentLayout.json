@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|c:\\users\\55pam\\onedrive\\desktop\\kras222\\reg\\reg\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\roomswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\roomswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\roomswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\roomswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\editroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\editroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\editroomwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\editroomwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\addroomwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\addroomwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\addroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\addroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\userswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\userswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\userswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\userswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\listboxwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\listboxwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\listboxwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\listboxwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\employeeswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\employeeswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\employeeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\employeeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\editemployeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\editemployeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\reg\\editemployeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83A788E8-05D7-4F0E-91BA-BF4609523602}|REG\\REG.csproj|solutionrelative:reg\\editemployeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditRoomWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditRoomWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\EditRoomWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditRoomWindow.xaml.cs",
+              "RelativeToolTip": "REG\\EditRoomWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:01:35.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditRoomWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditRoomWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\EditRoomWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditRoomWindow.xaml",
+              "RelativeToolTip": "REG\\EditRoomWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T18:01:12.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddRoomWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\AddRoomWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\AddRoomWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\AddRoomWindow.xaml",
+              "RelativeToolTip": "REG\\AddRoomWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T17:42:52.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\RoomsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\RoomsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\RoomsWindow.xaml.cs",
+              "RelativeToolTip": "REG\\RoomsWindow.xaml.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:32:52.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoomsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\RoomsWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\RoomsWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\RoomsWindow.xaml",
+              "RelativeToolTip": "REG\\RoomsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T17:32:14.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\MainWindow.xaml",
+              "RelativeToolTip": "REG\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T16:57:23.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\MainWindow.xaml.cs",
+              "RelativeToolTip": "REG\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:57:57.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddRoomWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\AddRoomWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\AddRoomWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\AddRoomWindow.xaml.cs",
+              "RelativeToolTip": "REG\\AddRoomWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:43:24.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\UsersWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\UsersWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\UsersWindow.xaml",
+              "RelativeToolTip": "REG\\UsersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T17:19:24.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\UsersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\UsersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\UsersWindow.xaml.cs",
+              "RelativeToolTip": "REG\\UsersWindow.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:19:35.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ListBoxWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\ListBoxWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\ListBoxWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\ListBoxWindow.xaml",
+              "RelativeToolTip": "REG\\ListBoxWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T16:22:44.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ListBoxWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\ListBoxWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\ListBoxWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\ListBoxWindow.xaml.cs",
+              "RelativeToolTip": "REG\\ListBoxWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:23:01.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EmployeesWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\EmployeesWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EmployeesWindow.xaml",
+              "RelativeToolTip": "REG\\EmployeesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T16:27:47.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditEmployeeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditEmployeeWindow.xaml",
+              "RelativeDocumentMoniker": "REG\\EditEmployeeWindow.xaml",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditEmployeeWindow.xaml",
+              "RelativeToolTip": "REG\\EditEmployeeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-21T16:29:27.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EmployeesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\EmployeesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EmployeesWindow.xaml.cs",
+              "RelativeToolTip": "REG\\EmployeesWindow.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:28:08.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EditEmployeeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditEmployeeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "REG\\EditEmployeeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\55pam\\OneDrive\\Desktop\\KRAS222\\REG\\REG\\EditEmployeeWindow.xaml.cs",
+              "RelativeToolTip": "REG\\EditEmployeeWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:29:32.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

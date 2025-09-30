@@ -1,0 +1,37 @@
+﻿<Window x:Class="REG.EditRoomWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактировать комнату" Height="400" Width="400"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="15">
+        <StackPanel>
+            <TextBlock Text="Редактировать комнату" 
+                       FontSize="16" FontWeight="Bold" 
+                       Margin="0,0,0,15"/>
+
+            <TextBlock Text="Номер комнаты:" Margin="0,5"/>
+            <TextBox x:Name="NumberTextBox" Margin="0,2,0,10"/>
+
+            <TextBlock Text="Этаж:" Margin="0,5"/>
+            <TextBox x:Name="FloorTextBox" Margin="0,2,0,10"/>
+
+            <TextBlock Text="Тип:" Margin="0,5"/>
+            <TextBox x:Name="TypeTextBox" Margin="0,2,0,10"/>
+
+            <TextBlock Text="Цена:" Margin="0,5"/>
+            <TextBox x:Name="PriceTextBox" Margin="0,2,0,10"/>
+
+            <TextBlock Text="Вместимость:" Margin="0,5"/>
+            <TextBox x:Name="CapacityTextBox" Margin="0,2,0,10"/>
+
+            <TextBlock Text="Статус:" Margin="0,5"/>
+            <TextBox x:Name="StatusTextBox" Margin="0,2,0,15"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Сохранить" Width="80" Margin="5" Click="SaveButton_Click"/>
+                <Button Content="Отмена" Width="80" Margin="5" Click="CancelButton_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
